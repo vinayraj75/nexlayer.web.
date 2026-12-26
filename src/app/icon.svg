@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="a" x1="27" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c7cb"/><stop offset=".22" stop-color="#9ca1a7"/><stop offset=".42" stop-color="#e8eaec"/><stop offset=".64" stop-color="#fff"/><stop offset=".82" stop-color="#b3b7bc"/><stop offset="1" stop-color="#8a8f95"/>
+    </linearGradient>
+    <linearGradient id="b" x1="252" y1="0" x2="678" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a3c40"/><stop offset=".1" stop-color="#8a8e93"/><stop offset=".26" stop-color="#4a4d51"/><stop offset=".44" stop-color="#f4f5f6"/><stop offset=".6" stop-color="#b9bdc1"/><stop offset=".78" stop-color="#e4e6e8"/><stop offset="1" stop-color="#8d9298"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0a0a0b"/>
+  <g transform="translate(36 178) scale(.62)">
+    <path fill="url(#a)" d="M27.5 225 L155 225 L268 128 C282 112 296 100 318 100 L439 99 L440 23.5 L285 23.5 C265 23.5 255.4 36.2 240 49 Z"/>
+    <path fill="url(#b)" d="M677.5 23.5 L542.5 23.5 L410 129 C398 140 392 144 372 144.5 L252.5 145 L253.5 225 L385 225 C405 225 420 218 436 206 Z"/>
+  </g>
+</svg>
